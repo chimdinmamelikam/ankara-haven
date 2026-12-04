@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ankara Haven | Beautiful Ankara Fabrics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="ann">Order in minutes on <b>WhatsApp</b> · Premium Hitarget ankara delivered nationwide</div>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo">Ankara<span>Haven</span></a>
+    <ul id="menu"></ul>
+    <button class="cart-btn" onclick="toggleCart(true)">🛍 Cart <b id="count">0</b></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <div class="eyebrow">Ankara · Readytowear · Owambe</div>
+        <h1>Beautiful and Colourful Hitarget Ankara.</h1>
+        <p>Rich, vibrant Hitarget wrappers chosen to make every celebration, church Sunday and everyday moment unforgettable. Mix, match and complete your look with blouse sets.</p>
+        <a class="btn" href="#shop">Shop Wrappers</a><a class="link" href="#arrivals">New arrivals →</a>
+      </div>
+      <div class="hero-img">
+        <div class="ph" style="--a:#1a3a8f;--b:#f4b400;--d:#fff"><img src="images/hero-1.jpg" alt="Ankara wrapper" onerror="this.remove()"></div>
+        <div class="ph" style="--a:#b3261e;--b:#ffd54f;--d:#1a2744"><img src="images/hero-2.jpg" alt="Ankara wrapper" onerror="this.remove()"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="perks"><div class="wrap">
+    <div class="perk"><strong>Quality Hitarget Ankara</strong><span>Shop for yourself and loved ones</span></div>
+    <div class="perk"><strong>Easy Ordering</strong><span>Fill your cart, make payment</span></div>
+    <div class="perk"><strong>Secure Online Payment</strong><span>Pay by card or transfer with Paystack</span></div>
+    <div class="perk"><strong>Need A Hand?</strong><span>Chat with us on WhatsApp</span></div>
+  </div></div>
+
+  <section id="arrivals">
+    <div class="wrap">
+      <div class="head"><div><div class="eyebrow">Just landed</div><h2>New Arrivals</h2><p>Fresh prints and fresh drops. Wrappers that speak before you do.</p></div>
+        <div class="arrows"><button onclick="rail(-1)">←</button><button onclick="rail(1)">→</button></div></div>
+      <div class="rail" id="rail"></div>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="head"><div><div class="eyebrow">Warm or cool</div><h2>Shop By Colour</h2><p>Fiery reds and golds, or calm blues and greens. Pick your mood.</p></div></div>
+      <div class="tiles">
+        <a class="tile wide" onclick="setFilter('colour','warm')"><div class="ph" style="--a:#d9532b;--b:#ffd54f;--d:#7a1020"><img src="images/colour-warm.jpg" alt="" onerror="this.remove()"></div><div class="t"><h3>Warm Tones</h3><span>Reds, golds & oranges →</span></div></a>
+        <a class="tile wide" onclick="setFilter('colour','cool')"><div class="ph" style="--a:#1a3a8f;--b:#7fd1c4;--d:#fff"><img src="images/colour-cool.jpg" alt="" onerror="this.remove()"></div><div class="t"><h3>Cool Tones</h3><span>Blues, greens & purples →</span></div></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="shop" style="padding-top:20px">
+    <div class="wrap">
+      <div class="head"><div><div class="eyebrow">The collection</div><h2>All Wrappers</h2></div></div>
+      <div class="tabs" id="tabs"></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <div class="marq"><div id="marq"></div></div>
+
+  <section>
+    <div class="wrap">
+      <div class="head"><div><div class="eyebrow">Shop More Hitarget Ankara</div><h2>Choose a beautiful Ankara Today</h2></div></div>
+      <div class="tiles" id="cats"></div>
+    </div>
+  </section>
+
+  <section class="story" id="about">
+    <div class="wrap">
+      <div class="ph" style="--a:#1a2744;--b:#c9a227;--d:#fff"><img src="images/about.jpg" alt="About us" onerror="this.remove()"></div>
+      <div>
+        <div class="eyebrow">Meet Ankara Haven</div>
+        <h2>Wrappers That Celebrate You</h2>
+        <p>We specialise in beautiful, high-quality Ankara wrappers, with every piece reflecting our culture and style. Wear a wrapper with its matching blouse, or mix and layer into a signature look of your own.</p>
+        <a class="btn" id="aboutWa" target="_blank">Chat with us</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div><div class="logo" style="color:#fff">Ankara<span>Haven</span></div><p style="margin-top:10px;max-width:320px">Beautiful, high-quality Ankara wrappers for every occasion.</p></div>
+    <div><h4>Categories</h4><div id="fcats"></div></div>
+    <div><h4>Help</h4><a id="fwa" target="_blank">Order on WhatsApp</a><a href="mailto:hello@yourdomain.com">hello@yourdomain.com</a></div>
+  </div>
+  <div class="copy">© 2026 Ankara Haven. All rights reserved.</div>
+</footer>
+
+<a class="wa-float" id="waFloat" target="_blank">💬 <span>Order on WhatsApp</span></a>
+
+<div id="app">
+  <div class="overlay" onclick="toggleCart(false)"></div>
+  <aside class="drawer">
+    <div class="dhead"><h3 id="dtitle">Your Cart</h3><button class="x" onclick="toggleCart(false)">×</button></div>
+    <div id="cartView" class="col">
+      <div class="dbody" id="items"></div>
+      <div class="dfoot">
+        <div class="line t"><span>Subtotal</span><span id="sub">₦0</span></div>
+        <button class="full navy" onclick="showCheckout()">Checkout</button>
+      </div>
+    </div>
+    <div id="checkView" class="col" style="display:none">
+      <form id="form" class="col" onsubmit="pay(event)">
+        <div class="dbody">
+          <label>Full name</label><input name="name" required>
+          <label>Email</label><input name="email" type="email" required>
+          <label>Phone / WhatsApp number</label><input name="phone" type="tel" required>
+          <label>Delivery address</label><textarea name="address" rows="2" required></textarea>
+          <label>City</label><input name="city" required>
+          <label>State</label>
+          <select name="state" id="state" onchange="totals()" required>
+            <option value="">Select state</option>
+            <option value="2500">Abuja (FCT)</option>
+            <option value="3000">Lagos</option>
+            <option value="4000">Other states</option>
+          </select>
+        </div>
+        <div class="dfoot">
+          <div class="line"><span>Subtotal</span><span id="sub2">₦0</span></div>
+          <div class="line"><span>Shipping</span><span id="ship">₦0</span></div>
+          <div class="line t"><span>Total</span><span id="tot">₦0</span></div>
+          <button class="full navy" type="submit">Pay Online (Paystack)</button>
+          <button class="full green" type="button" onclick="orderCartWA()">Order on WhatsApp</button>
+          <button class="full ghost" type="button" onclick="showCart()">Back to Cart</button>
+        </div>
+      </form>
+    </div>
+  </aside>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
