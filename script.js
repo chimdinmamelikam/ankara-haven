@@ -1,7 +1,7 @@
 /* ====== SETTINGS: EDIT THESE ====== */
 const CONFIG = {
   whatsapp: "2348064749685",                          // your number, international format, no + or spaces
-  paystackKey: "pk_test_8de702108617d560ff85be8f0d338113b0d9b9b7",        // Paystack public key
+  paystackKey: "pk_live_28b266ab48c501356eee3389a683e7286ae706a2",        // Paystack public key
   orderEndpoint: "https://formspree.io/f/yourFormId"  // Formspree URL: emails paid orders to you
 };
 /* ================================== */
